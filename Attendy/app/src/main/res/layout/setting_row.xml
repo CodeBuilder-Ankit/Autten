@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=" Privacy"
+        android:textSize="16sp"
+        android:drawableStart="@drawable/lock"
+        android:textColor="@color/black"
+        android:paddingVertical="8dp" />
+
+    <TextView
+        android:id="@+id/tvSecurity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=" Security"
+        android:textSize="16sp"
+        android:drawableStart="@drawable/security_24"
+        android:textColor="@color/black"
+        android:paddingVertical="8dp" />
+
+</LinearLayout>

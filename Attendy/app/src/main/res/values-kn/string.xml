@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಅಟೆಂಡಿ</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್ಗಳು</string>
+    <string name="logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="security">ಭದ್ರತೆ</string>
+    <string name="change_language">ಭಾಷೆಯನ್ನು ಬದಲಾಯಿಸಿ</string>
+    <string name="logout_confirm">ನೀವು ನಿಜವಾಗಿಯೂ ಲಾಗ್ ಔಟ್ ಮಾಡಲು ಬಯಸುವಿರಾ?</string>
+    <string name="cancel">ರದ್ದುಮಾಡು</string>
+    <string name="confirm">ದೃಢೀಕರಿಸಿ</string>
+</resources>

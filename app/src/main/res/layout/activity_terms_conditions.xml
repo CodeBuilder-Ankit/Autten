@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_gravity="center"
+            android:src="@drawable/privacy_tip_24"
+        android:contentDescription="Terms Icon"
+        android:background="@drawable/background_base"
+        android:elevation="6dp"
+        android:padding="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Terms &amp; Conditions"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_gravity="center"
+            android:textColor="#000000" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="By using our app, you agree to the following terms and conditions. Please read them carefully to understand your rights and obligations."
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:layout_marginTop="16dp"
+            android:textColor="#444444"
+            android:text="• You must use the app in accordance with local laws and regulations.\n\n• We may collect certain information to provide better services, always in compliance with our privacy policy.\n\n• You are responsible for maintaining the confidentiality of your login credentials.\n\n• Any misuse or unauthorized access may result in account suspension.\n\n• These terms may be updated at any time with or without notice.\n\nBy continuing to use this app, you accept the latest version of these terms."
+            android:lineSpacingExtra="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Last updated: June 2025"
+            android:textSize="12sp"
+            android:layout_marginTop="16dp"
+            android:textColor="#888888"
+            android:layout_gravity="end" />
+    </LinearLayout>
+</ScrollView>

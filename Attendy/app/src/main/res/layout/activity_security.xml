@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/appBackgroundColor"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".settings.SecurityActivity">
+
+    <LinearLayout
+        android:id="@+id/mainLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+
+        android:gravity="center_horizontal">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+
+            android:padding="10dp">
+
+            <ImageView
+                android:id="@+id/arrow_back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/arrow_back" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=" Security"
+                android:textStyle="bold"
+
+               android:gravity="center"
+                android:textColor="@color/black"
+                android:textSize="18sp"/> <!-- Changed to sp -->
+        </LinearLayout>
+
+        <!-- Card with Lock Icon -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardLock"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            app:cardCornerRadius="16dp"
+            android:layout_marginTop="30dp"
+            app:cardElevation="8dp">
+
+            <ImageView
+                android:id="@+id/imgLock"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="16dp"
+                android:src="@drawable/lock"
+                app:tint="@color/appColor"
+
+                android:contentDescription="Lock Icon" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Security Info Texts -->
+        <LinearLayout
+            android:id="@+id/securityInfoLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="40dp">
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Attendance data is secure and private"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:gravity="center" />
+
+            <TextView
+                android:id="@+id/tvDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your attendance records and profile data are securely stored and accessible only to you and authorized systems. We use trusted protocols to ensure that your data stays safe. This includes:"
+                android:textSize="14sp"
+                android:layout_marginTop="20dp" />
+
+            <!-- Feature List -->
+            <TextView
+                android:id="@+id/tvFeatureReports"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/message_24"
+                android:text="   Attendance reports"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:id="@+id/tvFeatureMonthly"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/bar_chart_24"
+                android:text="   Monthly summaries"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:id="@+id/tvFeatureLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/location_pin_24"
+                android:text="   Location-based check-ins"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:id="@+id/tvFeatureHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/history_24"
+                android:text="   Attendance history"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:id="@+id/tvFeatureProfile"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/account_circle"
+                android:text="   Profile details"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="30dp"
+            android:background="@color/appBackgroundColor" />
+
+        <!-- Login Security Toggle -->
+        <LinearLayout
+            android:id="@+id/loginSecurityLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="12dp"
+                android:gravity="center_vertical"
+                android:elevation="2dp">
+
+                <TextView
+                    android:id="@+id/tvToggleTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Show login security alerts on this device"
+                    android:textSize="16sp"
+                    android:textColor="@android:color/black"
+                    android:paddingEnd="8dp" />
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/securityToggle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:thumbTint="@drawable/switch_thumb_color"
+                    app:trackTint="@drawable/switch_track_color" />
+                />
+
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvToggleDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Get notified when your account is accessed from a new device. This helps keep your attendance data protected. Enable this setting on each device where you want to get notified."
+                android:textSize="14sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

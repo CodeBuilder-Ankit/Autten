@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "959419242925",
+    "project_id": "attendy-5cecc",
+    "storage_bucket": "attendy-5cecc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959419242925:android:3d9a049fad1f7bc4132924",
+        "android_client_info": {
+          "package_name": "com.ankit.attendy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL9DqE8wjL3raQjWwBsmbz7sHnX3AbJV0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

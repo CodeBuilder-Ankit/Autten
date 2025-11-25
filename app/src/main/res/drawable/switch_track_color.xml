@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/appColor" android:state_checked="true"/>
+    <item android:color="#CCCCCC" android:state_checked="false"/>
+</selector>
+
+<!--<selector xmlns:android="http://schemas.android.com/apk/res/android">-->
+<!--<item android:state_checked="true">-->
+<!--    <shape android:shape="rectangle">-->
+<!--        <corners android:radius="16dp" />-->
+<!--        <solid android:color="#1A00C853" /> &lt;!&ndash; Light green transparent &ndash;&gt;-->
+<!--    </shape>-->
+<!--</item>-->
+<!--<item>-->
+<!--    <shape android:shape="rectangle">-->
+<!--        <corners android:radius="16dp" />-->
+<!--        <solid android:color="#1A9E9E9E" /> &lt;!&ndash; Light gray transparent &ndash;&gt;-->
+<!--    </shape>-->
+<!--</item>-->
+<!--</selector>-->
+

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/popup_background"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/popupTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔒 Secure Access"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="#222222"
+        android:textSize="20sp"
+        android:paddingBottom="4dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enter last 4 digits of your phone number"
+        android:gravity="center"
+        android:textColor="#555555"
+        android:textSize="14sp"
+        android:paddingBottom="20dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp"
+        android:weightSum="4">
+
+        <EditText
+            android:id="@+id/digit1"
+            style="@style/OtpDigitStyle" />
+
+        <EditText
+            android:id="@+id/digit2"
+            style="@style/OtpDigitStyle" />
+
+        <EditText
+            android:id="@+id/digit3"
+            style="@style/OtpDigitStyle" />
+
+        <EditText
+            android:id="@+id/digit4"
+            style="@style/OtpDigitStyle" />
+    </LinearLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/submitOtpBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/appColor"
+        android:text="Verify"
+        android:textColor="@android:color/white"
+        android:textAllCaps="false"
+        android:paddingVertical="10dp"
+        android:textSize="16sp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/button_selector" />
+
+</LinearLayout>

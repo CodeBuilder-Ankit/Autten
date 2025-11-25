@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/home"
+        android:title="Home"
+        android:icon="@drawable/baseline_home_24"
+        />
+    <item android:id="@+id/edit"
+        android:title="DashBoard"
+        android:icon="@drawable/baseline_dashboard"
+
+        />
+    <item android:id="@+id/profile"
+        android:title="Profile"
+        android:icon="@drawable/account_circle"
+
+        />
+
+    <item android:id="@+id/setting"
+        android:icon="@drawable/baseline_settings"
+        android:title="Setting"
+        />
+    <item android:id="@+id/help"
+        android:icon="@drawable/baseline_support_agent_24"
+        android:title="Help"
+        />
+</menu>

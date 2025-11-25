@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/changelang"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="  Languages"
+        android:textSize="16sp"
+        android:drawableStart="@drawable/baseline_language_24"
+        android:textColor="@color/black"
+        android:paddingVertical="8dp" />
+
+    <TextView
+        android:id="@+id/tvAbout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=" Help Center"
+        android:textSize="16sp"
+        android:drawableStart="@drawable/help_24"
+        android:textColor="@color/black"
+        android:paddingVertical="8dp" />
+
+    <TextView
+        android:id="@+id/tvContact"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=" FAQs"
+        android:textSize="16sp"
+        android:drawableStart="@drawable/question_mark_24"
+        android:textColor="@color/black"
+        android:paddingVertical="8dp" />
+
+    <TextView
+        android:id="@+id/terms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=" Terms &amp; Conditions"
+        android:textSize="16sp"
+        android:drawableStart="@drawable/content_paste_24"
+        android:textColor="@color/black"
+        android:paddingVertical="8dp" />
+</LinearLayout>

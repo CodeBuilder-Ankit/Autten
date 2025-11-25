@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">அட்டெண்டி</string>
+    <string name="settings">அமைப்புகள்</string>
+    <string name="logout">வெளியேறு</string>
+    <string name="security">பாதுகாப்பு</string>
+    <string name="change_language">மொழியை மாற்று</string>
+    <string name="logout_confirm">உண்மையிலேயே வெளியேற விரும்புகிறீர்களா?</string>
+    <string name="cancel">ரத்து செய்</string>
+    <string name="confirm">உறுதி செய்</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <string name="app_name">અટેંડી</string>
+    <string name="settings">સેટિંગ્સ</string>
+    <string name="logout">લૉગઆઉટ</string>
+    <string name="security">સુરક્ષા</string>
+    <string name="change_language">ભાષા બદલો</string>
+    <string name="logout_confirm">શું તમે ખરેખર લૉગઆઉટ કરવા માંગો છો?</string>
+    <string name="cancel">રદ કરો</string>
+    <string name="confirm">ખાતરી કરો</string>
+</resources>

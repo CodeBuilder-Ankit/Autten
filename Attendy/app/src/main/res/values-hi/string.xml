@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">मेरा एप्लिकेशन</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="logout">लॉगआउट</string>
+    <string name="security">सुरक्षा</string>
+    <string name="change_language">भाषा बदलें</string>
+    <string name="logout_confirm">क्या आप वाकई लॉगआउट करना चाहते हैं?</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="confirm">पुष्टि करें</string>
+</resources>
